@@ -1,0 +1,21 @@
+2025-11-26 08:17:52,202 - __main__ - INFO - Logging initialisé: logs\scraper_20251126_081752.log
+2025-11-26 08:17:52,222 - __main__ - INFO - Scraper ThemeForest initialisé
+2025-11-26 08:17:52,223 - __main__ - INFO - URL de base: https://themeforest.net/search?sort=date
+2025-11-26 08:17:52,223 - __main__ - INFO - Page de départ: 1
+2025-11-26 08:17:52,223 - __main__ - INFO - Délai entre requêtes: 2.0s
+2025-11-26 08:17:52,223 - __main__ - INFO - Début du scraping
+2025-11-26 08:17:52,233 - __main__ - INFO - Scraping de la page 1: https://themeforest.net/search?sort=date
+2025-11-26 08:17:52,823 - __main__ - INFO - Nombre total de pages détecté: 60
+2025-11-26 08:17:52,830 - __main__ - INFO - 30 items extraits avec succès de cette page
+2025-11-26 08:17:52,830 - __main__ - INFO - Page 1 scrapée avec succès: 30 items ajoutés
+2025-11-26 08:17:54,831 - __main__ - INFO - Scraping de la page 2: https://themeforest.net/search?sort=date&page=2
+2025-11-26 08:17:55,042 - __main__ - INFO - 30 items extraits avec succès de cette page
+2025-11-26 08:17:55,043 - __main__ - INFO - Page 2 scrapée avec succès: 30 items ajoutés
+2025-11-26 08:17:57,043 - __main__ - INFO - Scraping de la page 3: https://themeforest.net/search?sort=date&page=3
+2025-11-26 08:17:57,243 - __main__ - INFO - 30 items extraits avec succès de cette page
+2025-11-26 08:17:57,243 - __main__ - INFO - Page 3 scrapée avec succès: 30 items ajoutés
+2025-11-26 08:17:59,244 - __main__ - INFO - Limite de 3 pages atteinte
+2025-11-26 08:17:59,245 - __main__ - INFO - Scraping terminé: 90 items collectés en 7.02s
+2025-11-26 08:17:59,245 - __main__ - INFO - Pages scrapées: 3
+2025-11-26 08:17:59,246 - __main__ - INFO - Résultats sauvegardés dans: output\scrape_results.json
+2025-11-26 08:17:59,246 - __main__ - INFO - Total: 90 items

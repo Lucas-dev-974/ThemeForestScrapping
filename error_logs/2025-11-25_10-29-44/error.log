@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "C:\Users\lcsystem\Desktop\DEV\ThemeForestScrapping\venv\Lib\site-packages\botasaurus\browser_decorator.py", line 201, in run_task
+    result = func(driver, data)
+  File "C:\Users\lcsystem\Desktop\DEV\ThemeForestScrapping\scapper.py", line 7, in scrape_heading
+    contentToGet = driver.find_elements("div.shared-item_cards-list-image_card_component__contentWrappershared-item_cards-list-image_card_component__landscapeImage")
+                   ^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Driver' object has no attribute 'find_elements'

@@ -1,0 +1,192 @@
+2025-11-26 08:01:02,629 - __main__ - INFO - Logging initialisé: logs\scraper_20251126_080102.log
+2025-11-26 08:01:02,649 - __main__ - INFO - Scraper ThemeForest initialisé
+2025-11-26 08:01:02,650 - __main__ - INFO - URL de base: https://themeforest.net/search?sort=date
+2025-11-26 08:01:02,650 - __main__ - INFO - Page de départ: 1
+2025-11-26 08:01:02,650 - __main__ - INFO - Délai entre requêtes: 2.0s
+2025-11-26 08:01:02,651 - __main__ - INFO - Début du scraping
+2025-11-26 08:01:02,662 - __main__ - INFO - Scraping de la page 1: https://themeforest.net/search?sort=date
+2025-11-26 08:01:03,715 - __main__ - INFO - Nombre total de pages détecté: 60
+2025-11-26 08:01:03,722 - __main__ - INFO - 30 items extraits avec succès de cette page
+2025-11-26 08:01:03,722 - __main__ - INFO - Page 1 scrapée avec succès: 30 items ajoutés
+2025-11-26 08:01:05,723 - __main__ - INFO - Scraping de la page 2: https://themeforest.net/search?sort=date&page=2
+2025-11-26 08:01:06,985 - __main__ - INFO - 30 items extraits avec succès de cette page
+2025-11-26 08:01:06,985 - __main__ - INFO - Page 2 scrapée avec succès: 30 items ajoutés
+2025-11-26 08:01:08,987 - __main__ - INFO - Scraping de la page 3: https://themeforest.net/search?sort=date&page=3
+2025-11-26 08:01:10,051 - __main__ - INFO - 30 items extraits avec succès de cette page
+2025-11-26 08:01:10,052 - __main__ - INFO - Page 3 scrapée avec succès: 30 items ajoutés
+2025-11-26 08:01:12,053 - __main__ - INFO - Scraping de la page 4: https://themeforest.net/search?sort=date&page=4
+2025-11-26 08:01:12,813 - __main__ - INFO - 30 items extraits avec succès de cette page
+2025-11-26 08:01:12,814 - __main__ - INFO - Page 4 scrapée avec succès: 30 items ajoutés
+2025-11-26 08:01:14,815 - __main__ - INFO - Scraping de la page 5: https://themeforest.net/search?sort=date&page=5
+2025-11-26 08:01:15,692 - __main__ - INFO - 30 items extraits avec succès de cette page
+2025-11-26 08:01:15,692 - __main__ - INFO - Page 5 scrapée avec succès: 30 items ajoutés
+2025-11-26 08:01:17,693 - __main__ - INFO - Scraping de la page 6: https://themeforest.net/search?sort=date&page=6
+2025-11-26 08:01:18,729 - __main__ - INFO - 30 items extraits avec succès de cette page
+2025-11-26 08:01:18,730 - __main__ - INFO - Page 6 scrapée avec succès: 30 items ajoutés
+2025-11-26 08:01:20,731 - __main__ - INFO - Scraping de la page 7: https://themeforest.net/search?sort=date&page=7
+2025-11-26 08:01:21,590 - __main__ - INFO - 30 items extraits avec succès de cette page
+2025-11-26 08:01:21,590 - __main__ - INFO - Page 7 scrapée avec succès: 30 items ajoutés
+2025-11-26 08:01:23,591 - __main__ - INFO - Scraping de la page 8: https://themeforest.net/search?sort=date&page=8
+2025-11-26 08:01:24,503 - __main__ - INFO - 30 items extraits avec succès de cette page
+2025-11-26 08:01:24,504 - __main__ - INFO - Page 8 scrapée avec succès: 30 items ajoutés
+2025-11-26 08:01:26,505 - __main__ - INFO - Scraping de la page 9: https://themeforest.net/search?sort=date&page=9
+2025-11-26 08:01:27,354 - __main__ - INFO - 30 items extraits avec succès de cette page
+2025-11-26 08:01:27,354 - __main__ - INFO - Page 9 scrapée avec succès: 30 items ajoutés
+2025-11-26 08:01:29,356 - __main__ - INFO - Scraping de la page 10: https://themeforest.net/search?sort=date&page=10
+2025-11-26 08:01:30,295 - __main__ - INFO - 30 items extraits avec succès de cette page
+2025-11-26 08:01:30,296 - __main__ - INFO - Page 10 scrapée avec succès: 30 items ajoutés
+2025-11-26 08:01:32,297 - __main__ - INFO - Scraping de la page 11: https://themeforest.net/search?sort=date&page=11
+2025-11-26 08:01:33,197 - __main__ - INFO - 30 items extraits avec succès de cette page
+2025-11-26 08:01:33,197 - __main__ - INFO - Page 11 scrapée avec succès: 30 items ajoutés
+2025-11-26 08:01:35,198 - __main__ - INFO - Scraping de la page 12: https://themeforest.net/search?sort=date&page=12
+2025-11-26 08:01:36,162 - __main__ - INFO - 30 items extraits avec succès de cette page
+2025-11-26 08:01:36,162 - __main__ - INFO - Page 12 scrapée avec succès: 30 items ajoutés
+2025-11-26 08:01:38,164 - __main__ - INFO - Scraping de la page 13: https://themeforest.net/search?sort=date&page=13
+2025-11-26 08:01:38,898 - __main__ - INFO - 30 items extraits avec succès de cette page
+2025-11-26 08:01:38,898 - __main__ - INFO - Page 13 scrapée avec succès: 30 items ajoutés
+2025-11-26 08:01:40,900 - __main__ - INFO - Scraping de la page 14: https://themeforest.net/search?sort=date&page=14
+2025-11-26 08:01:42,357 - __main__ - INFO - 30 items extraits avec succès de cette page
+2025-11-26 08:01:42,357 - __main__ - INFO - Page 14 scrapée avec succès: 30 items ajoutés
+2025-11-26 08:01:44,358 - __main__ - INFO - Scraping de la page 15: https://themeforest.net/search?sort=date&page=15
+2025-11-26 08:01:45,260 - __main__ - INFO - 30 items extraits avec succès de cette page
+2025-11-26 08:01:45,261 - __main__ - INFO - Page 15 scrapée avec succès: 30 items ajoutés
+2025-11-26 08:01:47,262 - __main__ - INFO - Scraping de la page 16: https://themeforest.net/search?sort=date&page=16
+2025-11-26 08:01:48,300 - __main__ - INFO - 30 items extraits avec succès de cette page
+2025-11-26 08:01:48,301 - __main__ - INFO - Page 16 scrapée avec succès: 30 items ajoutés
+2025-11-26 08:01:50,302 - __main__ - INFO - Scraping de la page 17: https://themeforest.net/search?sort=date&page=17
+2025-11-26 08:01:51,241 - __main__ - INFO - 30 items extraits avec succès de cette page
+2025-11-26 08:01:51,241 - __main__ - INFO - Page 17 scrapée avec succès: 30 items ajoutés
+2025-11-26 08:01:53,242 - __main__ - INFO - Scraping de la page 18: https://themeforest.net/search?sort=date&page=18
+2025-11-26 08:01:54,160 - __main__ - INFO - 30 items extraits avec succès de cette page
+2025-11-26 08:01:54,161 - __main__ - INFO - Page 18 scrapée avec succès: 30 items ajoutés
+2025-11-26 08:01:56,162 - __main__ - INFO - Scraping de la page 19: https://themeforest.net/search?sort=date&page=19
+2025-11-26 08:01:56,950 - __main__ - INFO - 30 items extraits avec succès de cette page
+2025-11-26 08:01:56,951 - __main__ - INFO - Page 19 scrapée avec succès: 30 items ajoutés
+2025-11-26 08:01:58,952 - __main__ - INFO - Scraping de la page 20: https://themeforest.net/search?sort=date&page=20
+2025-11-26 08:02:00,385 - __main__ - INFO - 30 items extraits avec succès de cette page
+2025-11-26 08:02:00,385 - __main__ - INFO - Page 20 scrapée avec succès: 30 items ajoutés
+2025-11-26 08:02:02,386 - __main__ - INFO - Scraping de la page 21: https://themeforest.net/search?sort=date&page=21
+2025-11-26 08:02:06,027 - __main__ - INFO - 30 items extraits avec succès de cette page
+2025-11-26 08:02:06,027 - __main__ - INFO - Page 21 scrapée avec succès: 30 items ajoutés
+2025-11-26 08:02:08,028 - __main__ - INFO - Scraping de la page 22: https://themeforest.net/search?sort=date&page=22
+2025-11-26 08:02:08,892 - __main__ - INFO - 30 items extraits avec succès de cette page
+2025-11-26 08:02:08,892 - __main__ - INFO - Page 22 scrapée avec succès: 30 items ajoutés
+2025-11-26 08:02:10,893 - __main__ - INFO - Scraping de la page 23: https://themeforest.net/search?sort=date&page=23
+2025-11-26 08:02:11,724 - __main__ - INFO - 30 items extraits avec succès de cette page
+2025-11-26 08:02:11,724 - __main__ - INFO - Page 23 scrapée avec succès: 30 items ajoutés
+2025-11-26 08:02:13,725 - __main__ - INFO - Scraping de la page 24: https://themeforest.net/search?sort=date&page=24
+2025-11-26 08:02:14,329 - __main__ - INFO - 30 items extraits avec succès de cette page
+2025-11-26 08:02:14,330 - __main__ - INFO - Page 24 scrapée avec succès: 30 items ajoutés
+2025-11-26 08:02:16,331 - __main__ - INFO - Scraping de la page 25: https://themeforest.net/search?sort=date&page=25
+2025-11-26 08:02:17,558 - __main__ - INFO - 30 items extraits avec succès de cette page
+2025-11-26 08:02:17,559 - __main__ - INFO - Page 25 scrapée avec succès: 30 items ajoutés
+2025-11-26 08:02:19,560 - __main__ - INFO - Scraping de la page 26: https://themeforest.net/search?sort=date&page=26
+2025-11-26 08:02:20,327 - __main__ - INFO - 30 items extraits avec succès de cette page
+2025-11-26 08:02:20,328 - __main__ - INFO - Page 26 scrapée avec succès: 30 items ajoutés
+2025-11-26 08:02:22,329 - __main__ - INFO - Scraping de la page 27: https://themeforest.net/search?sort=date&page=27
+2025-11-26 08:02:23,246 - __main__ - INFO - 30 items extraits avec succès de cette page
+2025-11-26 08:02:23,247 - __main__ - INFO - Page 27 scrapée avec succès: 30 items ajoutés
+2025-11-26 08:02:25,248 - __main__ - INFO - Scraping de la page 28: https://themeforest.net/search?sort=date&page=28
+2025-11-26 08:02:26,323 - __main__ - INFO - 30 items extraits avec succès de cette page
+2025-11-26 08:02:26,323 - __main__ - INFO - Page 28 scrapée avec succès: 30 items ajoutés
+2025-11-26 08:02:28,324 - __main__ - INFO - Scraping de la page 29: https://themeforest.net/search?sort=date&page=29
+2025-11-26 08:02:29,136 - __main__ - INFO - 30 items extraits avec succès de cette page
+2025-11-26 08:02:29,137 - __main__ - INFO - Page 29 scrapée avec succès: 30 items ajoutés
+2025-11-26 08:02:31,137 - __main__ - INFO - Scraping de la page 30: https://themeforest.net/search?sort=date&page=30
+2025-11-26 08:02:31,988 - __main__ - INFO - 30 items extraits avec succès de cette page
+2025-11-26 08:02:31,988 - __main__ - INFO - Page 30 scrapée avec succès: 30 items ajoutés
+2025-11-26 08:02:33,990 - __main__ - INFO - Scraping de la page 31: https://themeforest.net/search?sort=date&page=31
+2025-11-26 08:02:34,927 - __main__ - INFO - 30 items extraits avec succès de cette page
+2025-11-26 08:02:34,927 - __main__ - INFO - Page 31 scrapée avec succès: 30 items ajoutés
+2025-11-26 08:02:36,928 - __main__ - INFO - Scraping de la page 32: https://themeforest.net/search?sort=date&page=32
+2025-11-26 08:02:37,737 - __main__ - INFO - 30 items extraits avec succès de cette page
+2025-11-26 08:02:37,738 - __main__ - INFO - Page 32 scrapée avec succès: 30 items ajoutés
+2025-11-26 08:02:39,739 - __main__ - INFO - Scraping de la page 33: https://themeforest.net/search?sort=date&page=33
+2025-11-26 08:02:40,635 - __main__ - INFO - 30 items extraits avec succès de cette page
+2025-11-26 08:02:40,635 - __main__ - INFO - Page 33 scrapée avec succès: 30 items ajoutés
+2025-11-26 08:02:42,636 - __main__ - INFO - Scraping de la page 34: https://themeforest.net/search?sort=date&page=34
+2025-11-26 08:02:43,466 - __main__ - INFO - 30 items extraits avec succès de cette page
+2025-11-26 08:02:43,467 - __main__ - INFO - Page 34 scrapée avec succès: 30 items ajoutés
+2025-11-26 08:02:45,468 - __main__ - INFO - Scraping de la page 35: https://themeforest.net/search?sort=date&page=35
+2025-11-26 08:02:46,349 - __main__ - INFO - 30 items extraits avec succès de cette page
+2025-11-26 08:02:46,349 - __main__ - INFO - Page 35 scrapée avec succès: 30 items ajoutés
+2025-11-26 08:02:48,351 - __main__ - INFO - Scraping de la page 36: https://themeforest.net/search?sort=date&page=36
+2025-11-26 08:02:49,493 - __main__ - INFO - 30 items extraits avec succès de cette page
+2025-11-26 08:02:49,494 - __main__ - INFO - Page 36 scrapée avec succès: 30 items ajoutés
+2025-11-26 08:02:51,495 - __main__ - INFO - Scraping de la page 37: https://themeforest.net/search?sort=date&page=37
+2025-11-26 08:02:52,292 - __main__ - INFO - 30 items extraits avec succès de cette page
+2025-11-26 08:02:52,293 - __main__ - INFO - Page 37 scrapée avec succès: 30 items ajoutés
+2025-11-26 08:02:54,294 - __main__ - INFO - Scraping de la page 38: https://themeforest.net/search?sort=date&page=38
+2025-11-26 08:02:55,283 - __main__ - INFO - 30 items extraits avec succès de cette page
+2025-11-26 08:02:55,284 - __main__ - INFO - Page 38 scrapée avec succès: 30 items ajoutés
+2025-11-26 08:02:57,285 - __main__ - INFO - Scraping de la page 39: https://themeforest.net/search?sort=date&page=39
+2025-11-26 08:02:58,144 - __main__ - INFO - 30 items extraits avec succès de cette page
+2025-11-26 08:02:58,145 - __main__ - INFO - Page 39 scrapée avec succès: 30 items ajoutés
+2025-11-26 08:03:00,146 - __main__ - INFO - Scraping de la page 40: https://themeforest.net/search?sort=date&page=40
+2025-11-26 08:03:01,349 - __main__ - INFO - 30 items extraits avec succès de cette page
+2025-11-26 08:03:01,350 - __main__ - INFO - Page 40 scrapée avec succès: 30 items ajoutés
+2025-11-26 08:03:03,351 - __main__ - INFO - Scraping de la page 41: https://themeforest.net/search?sort=date&page=41
+2025-11-26 08:03:04,241 - __main__ - INFO - 30 items extraits avec succès de cette page
+2025-11-26 08:03:04,241 - __main__ - INFO - Page 41 scrapée avec succès: 30 items ajoutés
+2025-11-26 08:03:06,243 - __main__ - INFO - Scraping de la page 42: https://themeforest.net/search?sort=date&page=42
+2025-11-26 08:03:07,910 - __main__ - INFO - 30 items extraits avec succès de cette page
+2025-11-26 08:03:07,911 - __main__ - INFO - Page 42 scrapée avec succès: 30 items ajoutés
+2025-11-26 08:03:09,912 - __main__ - INFO - Scraping de la page 43: https://themeforest.net/search?sort=date&page=43
+2025-11-26 08:03:10,958 - __main__ - INFO - 30 items extraits avec succès de cette page
+2025-11-26 08:03:10,958 - __main__ - INFO - Page 43 scrapée avec succès: 30 items ajoutés
+2025-11-26 08:03:12,960 - __main__ - INFO - Scraping de la page 44: https://themeforest.net/search?sort=date&page=44
+2025-11-26 08:03:14,383 - __main__ - INFO - 30 items extraits avec succès de cette page
+2025-11-26 08:03:14,383 - __main__ - INFO - Page 44 scrapée avec succès: 30 items ajoutés
+2025-11-26 08:03:16,384 - __main__ - INFO - Scraping de la page 45: https://themeforest.net/search?sort=date&page=45
+2025-11-26 08:03:17,178 - __main__ - INFO - 30 items extraits avec succès de cette page
+2025-11-26 08:03:17,179 - __main__ - INFO - Page 45 scrapée avec succès: 30 items ajoutés
+2025-11-26 08:03:19,180 - __main__ - INFO - Scraping de la page 46: https://themeforest.net/search?sort=date&page=46
+2025-11-26 08:03:20,143 - __main__ - INFO - 30 items extraits avec succès de cette page
+2025-11-26 08:03:20,143 - __main__ - INFO - Page 46 scrapée avec succès: 30 items ajoutés
+2025-11-26 08:03:22,144 - __main__ - INFO - Scraping de la page 47: https://themeforest.net/search?sort=date&page=47
+2025-11-26 08:03:23,834 - __main__ - INFO - 30 items extraits avec succès de cette page
+2025-11-26 08:03:23,835 - __main__ - INFO - Page 47 scrapée avec succès: 30 items ajoutés
+2025-11-26 08:03:25,836 - __main__ - INFO - Scraping de la page 48: https://themeforest.net/search?sort=date&page=48
+2025-11-26 08:03:26,909 - __main__ - INFO - 30 items extraits avec succès de cette page
+2025-11-26 08:03:26,910 - __main__ - INFO - Page 48 scrapée avec succès: 30 items ajoutés
+2025-11-26 08:03:28,911 - __main__ - INFO - Scraping de la page 49: https://themeforest.net/search?sort=date&page=49
+2025-11-26 08:03:29,804 - __main__ - INFO - 30 items extraits avec succès de cette page
+2025-11-26 08:03:29,804 - __main__ - INFO - Page 49 scrapée avec succès: 30 items ajoutés
+2025-11-26 08:03:31,806 - __main__ - INFO - Scraping de la page 50: https://themeforest.net/search?sort=date&page=50
+2025-11-26 08:03:32,740 - __main__ - INFO - 30 items extraits avec succès de cette page
+2025-11-26 08:03:32,740 - __main__ - INFO - Page 50 scrapée avec succès: 30 items ajoutés
+2025-11-26 08:03:34,741 - __main__ - INFO - Scraping de la page 51: https://themeforest.net/search?sort=date&page=51
+2025-11-26 08:03:35,607 - __main__ - INFO - 30 items extraits avec succès de cette page
+2025-11-26 08:03:35,608 - __main__ - INFO - Page 51 scrapée avec succès: 30 items ajoutés
+2025-11-26 08:03:37,609 - __main__ - INFO - Scraping de la page 52: https://themeforest.net/search?sort=date&page=52
+2025-11-26 08:03:38,523 - __main__ - INFO - 30 items extraits avec succès de cette page
+2025-11-26 08:03:38,524 - __main__ - INFO - Page 52 scrapée avec succès: 30 items ajoutés
+2025-11-26 08:03:40,524 - __main__ - INFO - Scraping de la page 53: https://themeforest.net/search?sort=date&page=53
+2025-11-26 08:03:41,609 - __main__ - INFO - 30 items extraits avec succès de cette page
+2025-11-26 08:03:41,610 - __main__ - INFO - Page 53 scrapée avec succès: 30 items ajoutés
+2025-11-26 08:03:43,611 - __main__ - INFO - Scraping de la page 54: https://themeforest.net/search?sort=date&page=54
+2025-11-26 08:03:44,407 - __main__ - INFO - 30 items extraits avec succès de cette page
+2025-11-26 08:03:44,408 - __main__ - INFO - Page 54 scrapée avec succès: 30 items ajoutés
+2025-11-26 08:03:46,409 - __main__ - INFO - Scraping de la page 55: https://themeforest.net/search?sort=date&page=55
+2025-11-26 08:03:47,303 - __main__ - INFO - 30 items extraits avec succès de cette page
+2025-11-26 08:03:47,303 - __main__ - INFO - Page 55 scrapée avec succès: 30 items ajoutés
+2025-11-26 08:03:49,304 - __main__ - INFO - Scraping de la page 56: https://themeforest.net/search?sort=date&page=56
+2025-11-26 08:03:50,119 - __main__ - INFO - 30 items extraits avec succès de cette page
+2025-11-26 08:03:50,120 - __main__ - INFO - Page 56 scrapée avec succès: 30 items ajoutés
+2025-11-26 08:03:52,121 - __main__ - INFO - Scraping de la page 57: https://themeforest.net/search?sort=date&page=57
+2025-11-26 08:03:53,167 - __main__ - INFO - 30 items extraits avec succès de cette page
+2025-11-26 08:03:53,167 - __main__ - INFO - Page 57 scrapée avec succès: 30 items ajoutés
+2025-11-26 08:03:55,168 - __main__ - INFO - Scraping de la page 58: https://themeforest.net/search?sort=date&page=58
+2025-11-26 08:03:56,358 - __main__ - INFO - 30 items extraits avec succès de cette page
+2025-11-26 08:03:56,358 - __main__ - INFO - Page 58 scrapée avec succès: 30 items ajoutés
+2025-11-26 08:03:58,359 - __main__ - INFO - Scraping de la page 59: https://themeforest.net/search?sort=date&page=59
+2025-11-26 08:03:59,917 - __main__ - INFO - 30 items extraits avec succès de cette page
+2025-11-26 08:03:59,918 - __main__ - INFO - Page 59 scrapée avec succès: 30 items ajoutés
+2025-11-26 08:04:01,919 - __main__ - INFO - Scraping de la page 60: https://themeforest.net/search?sort=date&page=60
+2025-11-26 08:04:03,389 - __main__ - INFO - 30 items extraits avec succès de cette page
+2025-11-26 08:04:03,389 - __main__ - INFO - Page 60 scrapée avec succès: 30 items ajoutés
+2025-11-26 08:04:03,390 - __main__ - INFO - Dernière page atteinte (60/60)
+2025-11-26 08:04:03,391 - __main__ - INFO - Scraping terminé: 1800 items collectés en 180.74s
+2025-11-26 08:04:03,391 - __main__ - INFO - Pages scrapées: 60
+2025-11-26 08:04:03,400 - __main__ - INFO - Résultats sauvegardés dans: output\scrape_results_20251126_080403.json
+2025-11-26 08:04:03,401 - __main__ - INFO - Total: 1800 items
